@@ -5,7 +5,7 @@ A Python package for detecting repeated spatial patterns in spatial omics data, 
 ## Install
 
 ```bash
-pip install repspat
+pip install git+https://github.com/amanpreet60/repspat.git
 ```
 
 ## Usage
@@ -120,7 +120,7 @@ print(results[results["adj_p"] >= 0.05])
 matrix = pairwise_results_to_matrix(adata)
 ```
 
-See `example.ipynb` for a full walkthrough on a TNBC dataset.
+See [`examples/example.ipynb`](examples/example.ipynb) for a full walkthrough on a TNBC dataset.
 
 ## API
 
@@ -155,6 +155,14 @@ Builds an adjacency matrix and network graph from `adata.uns["repspat_mmd_result
 
 - Python >= 3.9
 - numpy, pandas, scipy, scikit-learn, statsmodels, scanpy, squidpy >= 1.2, matplotlib, networkx
+
+## Workshop
+
+repSpat was taught as a 90-minute workshop at BioC 2026: [materials](https://amanpreet60.github.io/repSpat_Workshop/) and [recording](https://www.youtube.com/watch?v=gRHf8m3fn7Y).
+
+## Reference
+
+This package implements the method in Senanayake, R. & Jeganathan, P. (2026). A Robust Nonparametric Framework for Detecting Repeated Spatial Patterns. *Spatial Statistics*, 101025. https://doi.org/10.1016/j.spasta.2026.101025
 
 ## License
 
